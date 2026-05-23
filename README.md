@@ -12,9 +12,7 @@
     family hardware business
 
 ## 🌐 Connect With Me
-- Instagram: *[https://www.instagram.com/roshangupta_0007/](https://www.instagram.com/roshangupta_0007/)*
--   LinkedIn: *[https://www.linkedin.com/in/roushangupta7/](https://www.linkedin.com/in/roushangupta7/)*
--   GitHub: *[https://github.com/Roushan-0007](https://github.com/Roushan-0007)*
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/roshangupta_0007/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roushangupta7/)
 
 ## 💻 Tech Stack (Learning & Using)
 
