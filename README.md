@@ -1,10 +1,10 @@
-# Hi 👋, I'm Roushan Gupta
+# Hi 👋, I'm Roushan Kr Gupta
 
 ### 🎓 B.Tech AI & ML Student \| 💻 Aspiring AI Engineer \| 🚀 Learning C, Python & Development
 
 -   🌱 Currently studying **AI & ML at Assam Don Bosco University**
--   📚 Preparing for **GATE CSE**
--   💡 Interested in **Artificial Intelligence, Programming, Linux, and
+-   📚 Preparing for **PLACEMENT**
+-   💡 Interested in **Artificial Intelligence, Cyber Security,Programming, Linux, and
     Problem Solving**
 -   🛠️ Exploring **C, Python, Git, GitHub, DSA & Machine Learning**
 -   🔭 Goal: Build strong skills in **AI/ML and Software Engineering**
@@ -12,9 +12,9 @@
     family hardware business
 
 ## 🌐 Connect With Me
-
--   LinkedIn: *(add your profile link here)*
--   GitHub: *(add your GitHub profile link here)*
+- Instagram: *[https://www.instagram.com/roshangupta_0007/](https://www.instagram.com/roshangupta_0007/)*
+-   LinkedIn: *[https://www.linkedin.com/in/roushangupta7/](https://www.linkedin.com/in/roushangupta7/)*
+-   GitHub: *[https://github.com/Roushan-0007](https://github.com/Roushan-0007)*
 
 ## 💻 Tech Stack (Learning & Using)
 
@@ -38,9 +38,9 @@
 
 Replace `yourusername` below:
 
-![Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=Roushan-0007&show_icons=true)
 ![Top
-Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact)
+Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Roushan-0007&layout=compact)
 
 ------------------------------------------------------------------------
 
