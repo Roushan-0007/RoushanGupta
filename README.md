@@ -6,7 +6,7 @@
 -   📚 Preparing for **PLACEMENT**
 -   💡 Interested in **Artificial Intelligence, Cyber Security,Programming, Linux, and
     Problem Solving**
--   🛠️ Exploring **C, Python, Git, GitHub, DSA & Machine Learning**
+-   🛠️ Exploring **C, C++, Python, Git, GitHub, DSA & Machine Learning**
 -   🔭 Goal: Build strong skills in **AI/ML and Software Engineering**
 -   ⚡ Fun fact: I also help manage and plan expansion ideas for my
     family hardware business
@@ -28,7 +28,7 @@
 → Master C programming
 → Improve communication skills
 → Build AI/ML projects
-→ Prepare for GATE CSE
+→ Prepare for Placement
 → Learn DSA & GitHub properly
 ```
 
